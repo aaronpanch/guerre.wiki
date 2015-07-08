@@ -25,8 +25,9 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 
 * You don't need to follow the mockup to a T; however, you must include all the elements on the page (they're needed for later!)
 * One goal is to practice CSS, so use the wealth of the internet to help you out
-* Another goal is to lean effective ways of organizing markup and CSS, so see if you can come up with a cool schema
+* Another goal is to learn effective ways of organizing markup and CSS, so see if you can come up with a cool schema
 * Please don't use any third-party libraries--the goal of this is to practice CSS! If you're having a lot of trouble you may use a grid framework but it's not necessary.
+* It's highly encouraged to use [SASS](http://sass-lang.com/) and leverage the tools it provides.
 * Do you best to employ [semantic markup](https://en.wikipedia.org/wiki/Semantic_HTML)
 * The cross-hatched/shaded regions represent the backs of the playing cards. In the picture above they are the face down cards played during a _war_.
 * The areas designated as "logo" should use the respective logos (there are two that are referred to: [`app/images/logo_dark.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_dark.png) and [`app/images/logo_light.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_light.png)
