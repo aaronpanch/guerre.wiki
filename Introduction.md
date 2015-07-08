@@ -11,8 +11,11 @@ There are a few steps to making this project happen. I'll try to add some harder
 #### 1. Set up your development environment as outline in the project root's README file.
 There are a handful of useful libraries and tools that will make your life easy.  Don't worry if you don't know what each of them do yet, we'll get to that later.
 
+The last step of the README "starts" the development environment and the automated build pipeline.  This automated process watches for changes to HTML, SCSS, JS files, and re-compiles the necessary pieces (e.g. converting SCSS to CSS) while also refreshing your browser tab (sometimes it's delayed so be patient or manually refresh).
+
+
 #### 2. Build the following mockup in HTML/CSS
-Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser version of the mockup below. This step sounds easy, but is the "meat" of this whole exercise (if it were a dinner).  In future steps, we'll be adding interactivity to our app but to start we will need to build a static page that looks like the mockup below:
+Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser version of the mockup below. This step sounds easy, but is the "meat" of this whole exercise (if it were a dinner).  In future steps, we'll be adding interactivity to our app but to start we will need to build a static page that looks like the mockup below.
 
 ![](https://raw.githubusercontent.com/aaronpanch/guerre/wikiResources/mockup.jpg)
 
@@ -33,3 +36,4 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 * Feel free to use any browser technology available (a.k.a probably avoid IE)
 * The page does **not** need to be responsive--plan for it to fit on a large widescreen display ~ 1440ish pixels
 * Have fun with the design! Choose exciting colors, add some shadow, or use a non-stock font!
+* For this step in the exercise you'll only need to be dealing with the HTML index page [`app/index.html`](https://github.com/aaronpanch/guerre/blob/master/app/index.html) and the styles directory [`app/styles`](https://github.com/aaronpanch/guerre/tree/master/app/styles). In the HTML file, look for the element that says "Add markup here!".
