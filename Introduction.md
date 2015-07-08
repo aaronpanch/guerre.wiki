@@ -30,8 +30,9 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 * Do you best to employ [semantic markup](https://en.wikipedia.org/wiki/Semantic_HTML)
 * The cross-hatched/shaded regions represent the backs of the playing cards. In the picture above they are the face down cards played during a _war_.
 * The areas designated as "logo" should use the respective logos (there are two that are referred to: [`app/images/logo_dark.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_dark.png) and [`app/images/logo_light.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_light.png)
+* Please re-create using CSS (i.e. not an image) the card faces.  You can use [unicode characters](https://en.wikipedia.org/wiki/Playing_cards_in_Unicode) for each of the playing card suits. (You can even get fancy and try a [non-french suit](https://en.wikipedia.org/wiki/Suit_(cards))!
 * The boxed item with the word "Draw" is a button (that will initiate a war round).
-* For simplicity, just use the raw values for score, round, and playing card rank pictured in the mockup
+* For simplicity, just use the values for score, round, and playing card rank that are pictured in the mockup.  If you really want you can get fancy.
 * Avoid using explicit heights and widths on HTML elements (this doesn't mean that you can't, only use if you need to)
 * Feel free to use any browser technology available (a.k.a probably avoid IE)
 * The page does **not** need to be responsive--plan for it to fit on a large widescreen display ~ 1440ish pixels
