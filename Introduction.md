@@ -21,8 +21,10 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 
 * You don't need to follow the mockup to a T; however, you must include all the elements on the page (they're needed for later!)
 * The cross-hatched/shaded regions represent the backs of the playing cards. In the picture above they are the face down cards played during a _war_.
-* The areas designated as "logo" should use the respective logos (there are two that are referred to: app/images/logo_dark.png and app/images/logo_light.png
+* The areas designated as "logo" should use the respective logos (there are two that are referred to: [`app/images/logo_dark.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_dark.png) and [`app/images/logo_light.png`](https://raw.githubusercontent.com/aaronpanch/guerre/master/app/images/logo_light.png)
 * The boxed item with the word "Draw" is a button (that will initiate a war round).
 * For simplicity, just use the raw values for score, round, and playing card rank pictured in the mockup
 * Avoid using explicit heights and widths on HTML elements (this doesn't mean that you can't, only use if you need to)
-* The page does *not* need to be responsive--plan that it fits on a large widescreen display ~ 1440ish pixels
+* Feel free to use any browser technology available (a.k.a probably avoid IE)
+* The page does **not** need to be responsive--plan for it to fit on a large widescreen display ~ 1440ish pixels
+* Have fun with the design! Choose exciting colors, add some shadow, or use a non-stock font!
