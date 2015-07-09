@@ -8,7 +8,7 @@ This purpose of this exercise is to practice translating mockups (ideas, drawing
 
 There are a few steps to making this project happen. I'll try to add some harder challenge problems along the way, but for now, we're going follow these steps:
 
-#### 1. Set up your development environment as outline in the project root's README file.
+#### 1. Set up your development environment as outlined in the project root's README file.
 There are a handful of useful libraries and tools that will make your life easy.  Don't worry if you don't know what each of them do yet, we'll get to that later.
 
 The last step of the README "starts" the development environment and the automated build pipeline.  This automated process watches for changes to HTML, SCSS, JS files, and re-compiles the necessary pieces (e.g. converting SCSS to CSS) while also refreshing your browser tab (sometimes it's delayed so be patient or manually refresh).
