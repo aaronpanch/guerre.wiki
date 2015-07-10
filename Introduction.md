@@ -40,4 +40,5 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 * Feel free to use any browser technology available (a.k.a probably avoid IE)
 * The page does **not** need to be responsive--plan for it to fit on a large widescreen display ~ 1440ish pixels
 * Have fun with the design! Choose exciting colors, add some shadow, or use a non-stock font!
+* This task does not need Javascript, so don't use it!
 * For this step in the exercise you'll only need to be dealing with the HTML index page [`app/index.html`](https://github.com/aaronpanch/guerre/blob/master/app/index.html#L32) and the styles directory [`app/styles`](https://github.com/aaronpanch/guerre/tree/master/app/styles). In the HTML file, look for the element that says "Add markup here!".
