@@ -4,6 +4,8 @@ To learn about the game itself and the rules check out this [article](https://en
 
 This purpose of this exercise is to practice translating mockups (ideas, drawings, visions) into HTML, learn cool CSS skills, and to gain experience componentizing and organizing front-end "components."
 
+**UPDATE:**  I've pushed a possible solution to the branch (emphasis on the fact that it's not the only solution out there).  Check out the `part1Aaron` branch. **No peeking if you haven't done it yourself!**
+
 ## Directions
 
 There are a few steps to making this project happen. I'll try to add some harder challenge problems along the way, but for now, we're going follow these steps:
