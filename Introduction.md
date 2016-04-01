@@ -44,3 +44,8 @@ Write necessary HTML and [SASS](http://sass-lang.com/)/CSS to create a browser v
 * Have fun with the design! Choose exciting colors, add some shadow, or use a non-stock font!
 * This task does not need Javascript, so don't use it!
 * For this step in the exercise you'll only need to be dealing with the HTML index page [`app/index.html`](https://github.com/aaronpanch/guerre/blob/master/app/index.html#L32) and the styles directory [`app/styles`](https://github.com/aaronpanch/guerre/tree/master/app/styles). In the HTML file, look for the element that says "Add markup here!".
+
+*Some site for inspiration and reference*
+
+- [Dribbble](https://dribbble.com/shots)
+- [Flexbox Docs](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
